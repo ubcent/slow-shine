@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="My winter kit — Slow Shine by Nataly. Personal rituals, winter wellbeing and thoughtful gifts.">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48 64x64">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+
+<title>My winter kit</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;1,400&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow column like a personal letter - short hero, then one card per product (why I take it · how · what science allows us to say), honest note, consultation CTA. Brand tokens from Slow Shine design system. */
+:root{
+  --bg:#F5F0E8; --surface:#FFFDF9; --sunk:#EDE6DA;
+  --ink:#2C1810; --soft:#6E5C51; --faint:#9A897D;
+  --sage:#7D9B76; --sage-ink:#4F6B49; --on-sage:#FFFFFF;
+  --clay:#C4856A; --clay-ink:#9A5A40; --winter:#5F7A8C;
+  --line:rgba(44,24,16,.12);
+  --f-display:'Playfair Display',Georgia,'Times New Roman',serif;
+  --f-body:'Inter',system-ui,-apple-system,'Segoe UI',sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#1A1512; --surface:#251E19; --sunk:#201A16; --ink:#F0E9E1; --soft:#B5A396; --faint:#86766A;
+  --sage:#8DAD86; --sage-ink:#A9C6A2; --on-sage:#1A1512; --clay:#D29880; --clay-ink:#E0AE98; --winter:#9DB6C6;
+  --line:rgba(240,233,225,.12); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1A1512; --surface:#251E19; --sunk:#201A16; --ink:#F0E9E1; --soft:#B5A396; --faint:#86766A;
+  --sage:#8DAD86; --sage-ink:#A9C6A2; --on-sage:#1A1512; --clay:#D29880; --clay-ink:#E0AE98; --winter:#9DB6C6;
+  --line:rgba(240,233,225,.12); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--f-body);margin:0}
+a{color:var(--sage-ink)}
+:focus-visible{outline:2px solid var(--clay);outline-offset:2px;border-radius:6px}
+.wrap{max-width:720px;margin:0 auto;padding-block:20px 72px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:28px}
+.top{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-family:var(--f-display);font-style:italic;font-size:17px}
+.other{margin-left:auto;font-size:13px;font-weight:600}
+header.hero{display:flex;flex-direction:column;gap:10px;padding-top:12px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--winter);font-weight:600}
+.eyebrow:empty{display:none}
+h1{font-family:var(--f-display);font-weight:500;font-size:clamp(34px,7vw,52px);line-height:1.05;margin:0;text-wrap:balance}
+h1 em{font-style:italic;color:var(--clay-ink)}
+.lede{font-size:18px;color:var(--soft);margin:0;max-width:60ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:4px 12px;background:var(--surface)}
+.list{display:flex;flex-direction:column;gap:16px}
+.prod{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;display:grid;grid-template-columns:132px 1fr;gap:12px 20px;align-items:start}
+.prod.noimg{grid-template-columns:1fr}
+.prod .pic{grid-row:1/span 5;display:flex;align-items:flex-start;justify-content:center}
+.prod .pic img{max-width:100%;max-height:190px;height:auto;width:auto;filter:drop-shadow(0 8px 14px rgba(44,24,16,.16))}
+.prod>*:not(.pic){min-width:0}
+@media (max-width:520px){.prod{grid-template-columns:84px 1fr;padding:16px;gap:10px 14px}.prod .pic img{max-height:130px}.prod .pic{grid-row:1/span 2}.prod .rows,.prod .science,.prod .btn{grid-column:1/-1}}
+.opts{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:8px}
+.optl{grid-column:1/-1;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.opt{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px 10px;text-decoration:none;color:var(--ink);background:var(--bg)}
+a.opt:hover{border-color:var(--sage)}
+.opt img{width:44px;height:58px;object-fit:contain;flex:none}
+.opt .noimg{width:44px;height:58px;flex:none;border-radius:8px;background:var(--sunk)}
+.opt span{min-width:0;font-size:14px}.opt b{font-weight:600;display:block}.opt small{color:var(--soft);font-size:12.5px;display:block;line-height:1.35}
+.ptabs{display:flex;gap:8px;flex-wrap:wrap}
+.chip{border:1.5px solid var(--sage-ink);background:transparent;color:var(--sage-ink);border-radius:999px;padding:7px 18px;font:600 14px var(--f-body);cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--sage-ink);color:var(--on-sage)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#1A1512}}
+:root[data-theme="dark"] .chip[aria-pressed="true"]{color:#1A1512}
+.pairs[hidden]{display:none}
+.pairs{display:flex;flex-direction:column;gap:14px}
+.pcard2{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.ptop{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:start}
+.ptop img{width:96px;height:110px;object-fit:contain}
+.ptop div{display:flex;flex-direction:column;gap:6px;min-width:0}
+.ptop b{font-family:var(--f-display);font-weight:500;font-size:20px}
+.ptop p{margin:0;font-size:14px;color:var(--soft)}
+.eyebrow2{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--clay-ink);font-weight:600}
+.plus{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+.xrow{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px}
+.xitem{display:flex;gap:10px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:8px;text-decoration:none;color:var(--ink);background:#fff}
+.xitem:hover{border-color:var(--sage)}
+.xitem img{width:52px;height:52px;object-fit:contain;flex:none}
+.xitem span{font-size:13px;line-height:1.3;min-width:0;color:#2C1810}.xitem small{display:block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#9A897D}
+.gc-wrap{display:grid;grid-template-columns:1fr;gap:12px;max-width:440px}
+.gc-wrap h3{font-family:var(--f-display);font-weight:500;font-size:22px;margin:0}
+.gc-wrap p.gcnote{margin:0;font-size:14px;color:var(--soft)}
+.gc-wrap .card{background:radial-gradient(circle at 85% 15%,rgba(224,174,152,.35),transparent 45%),linear-gradient(135deg,#55744E 0%,#2F4430 100%);color:#F5F0E8;aspect-ratio:148/105;width:100%;border-radius:18px;padding:clamp(18px,5vw,40px);display:grid;grid-template-rows:auto 1fr auto;gap:10px;position:relative;overflow:hidden;-webkit-print-color-adjust:exact;print-color-adjust:exact;box-shadow:0 18px 40px rgba(47,68,48,.25)}
+.gc-wrap .card::before{content:"";position:absolute;inset:10px;border:1px solid rgba(245,240,232,.35);border-radius:12px;pointer-events:none}
+.gc-wrap .card::after{content:"✳";position:absolute;right:clamp(16px,4vw,34px);top:clamp(10px,3vw,24px);font-size:clamp(40px,10vw,80px);color:rgba(245,240,232,.18);line-height:1}
+.gc-wrap .card .brand{font-family:var(--f-display);font-style:italic;font-size:clamp(14px,3vw,18px);color:#F2C9B5;position:relative}
+.gc-wrap .card .mid{display:flex;flex-direction:column;justify-content:center;gap:clamp(4px,1.5vw,10px);position:relative}
+.gc-wrap .card .kicker{font-size:clamp(10px,2vw,12px);letter-spacing:.16em;text-transform:uppercase;color:#D6E4D0;font-weight:600}
+.gc-wrap .card h1{font-family:var(--f-display);font-weight:500;font-size:clamp(22px,6vw,34px);line-height:1.05;margin:0;color:#FFFDF9}
+.gc-wrap .card h1 em{color:#F2C9B5}
+.gc-wrap .card .desc{margin:0;font-size:clamp(11px,2.6vw,13.5px);color:rgba(245,240,232,.85);max-width:46ch}
+.gc-wrap .card .foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:clamp(10px,2.2vw,13px);color:rgba(245,240,232,.8);border-top:1px dashed rgba(245,240,232,.35);padding-top:8px;position:relative}
+.gc-wrap .card .foot b{color:#FFFDF9;font-weight:600}
+.gcform{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gcform label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;color:var(--soft);min-width:0}
+.gcform .wide,.gcform .btn{grid-column:1/-1}
+.gcform input{font:inherit;font-size:15px;padding:9px 11px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink);min-width:0}
+.gcform .btn{border:0;cursor:pointer;justify-self:stretch;justify-content:center;font-size:15px;padding:11px 16px}
+.gcmsg{width:100%;min-height:110px;font:inherit;font-size:14px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
+display:flex;flex-direction:column;gap:14px}
+.gifts h2,.shelf h2{font-family:var(--f-display);font-weight:500;font-size:28px;margin:0}
+.gifts>p,.shelf>p{margin:0;color:var(--soft)}
+.ggrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.gcard{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.gcard img{height:150px;width:auto;max-width:100%;object-fit:contain;align-self:center;filter:drop-shadow(0 8px 14px rgba(44,24,16,.16))}
+.gcard b{font-family:var(--f-display);font-weight:500;font-size:19px}
+.gcard p b{font-family:inherit;font-size:inherit;font-weight:600;color:var(--ink)}
+.gcard p{margin:0;font-size:14px;color:var(--soft)}
+.price{font-weight:600;font-size:15px}.price s{color:var(--faint);font-weight:400;margin-left:6px}
+.gcard .btn{margin-top:auto}
+.ideas{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.note{font-size:13.5px;color:var(--soft);background:var(--sunk);border-radius:12px;padding:12px 14px;margin:0}
+.shelf{display:flex;flex-direction:column;gap:12px}
+.srow{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.sitem{display:flex;gap:12px;align-items:center;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px}
+a.sitem{text-decoration:none;color:var(--ink)}a.sitem:hover{border-color:var(--sage)}
+.sitem img{width:64px;height:64px;object-fit:contain}
+.arts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:4px 0}
+.arts figure{margin:0;display:flex;flex-direction:column;gap:6px}
+.arts img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block}
+.arts figcaption{font-size:12px;color:var(--faint);line-height:1.35}
+@media (max-width:520px){.arts{grid-template-columns:1fr 1fr}.arts figure:first-child{grid-column:1/-1}.arts figure:first-child img{aspect-ratio:16/9}}
+.sitem span{font-size:14px;font-weight:500;min-width:0;overflow-wrap:anywhere}.sitem small{display:block;color:var(--faint);font-weight:400;font-size:12.5px}
+.prod .head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.prod h2{font-family:var(--f-display);font-weight:500;font-size:24px;margin:0}
+.prod .when{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--sage-ink);background:color-mix(in srgb,var(--sage) 16%,transparent);border-radius:999px;padding:3px 10px}
+.why{font-family:var(--f-display);font-style:italic;font-size:19px;line-height:1.45;margin:0;color:var(--ink)}
+.why::before{content:"- ";color:var(--clay)}
+.rows{display:grid;grid-template-columns:110px 1fr;gap:6px 14px;font-size:14.5px;margin:0}
+.rows dt{color:var(--faint);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding-top:3px}
+.rows dd{margin:0;min-width:0}
+@media (max-width:480px){.rows{grid-template-columns:1fr}.rows dt{padding-top:6px}}
+.science{font-size:14px;color:var(--soft);border-top:1px dashed var(--line);padding-top:10px;margin:0}
+.science b{color:var(--ink);font-weight:600}
+.btn{display:inline-flex;align-items:center;gap:6px;background:var(--sage-ink);color:var(--on-sage);text-decoration:none;font-weight:600;font-size:14px;border-radius:999px;padding:8px 16px;justify-self:start}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn:not(.ghost):not(.soon){color:#1A1512}}
+:root[data-theme="dark"] .btn:not(.ghost):not(.soon){color:#1A1512}
+.btns{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px}
+.btn.ghost{background:transparent;color:var(--sage-ink);border:1.5px solid var(--sage-ink)}
+.btn.soon{background:transparent;color:var(--soft);border:1.5px dashed var(--line);pointer-events:none}
+.honest{background:var(--sunk);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.honest h2,.cta h2,.care h2{font-family:var(--f-display);font-weight:500;font-size:24px;margin:0}
+.honest p,.care p{margin:0}
+.care{border-left:3px solid var(--winter);padding:4px 0 4px 18px;display:flex;flex-direction:column;gap:8px}
+.care ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+.deep{display:flex;flex-direction:column;gap:10px;padding:8px 0}
+.deep h2{font-family:var(--f-display);font-weight:500;font-size:24px;margin:0}
+.deep blockquote{margin:0;font-family:var(--f-display);font-style:italic;font-size:21px;line-height:1.4;color:var(--clay-ink);border-left:3px solid var(--clay);padding-left:16px}
+.deep cite{display:block;font-family:var(--f-body);font-style:normal;font-size:12px;color:var(--faint);margin-top:6px}
+.deep p{margin:0}
+.book{margin:0;display:flex;flex-direction:column;gap:8px}
+.book img{width:100%;height:auto;border-radius:16px;display:block}
+.book figcaption{font-size:13px;color:var(--faint)}
+.deep ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px}
+.deep .q{background:var(--sunk);border-radius:12px;padding:14px 16px;font-weight:500}
+.cta{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.code{font-family:var(--f-display);font-size:30px;letter-spacing:.08em;color:var(--clay-ink)}
+.contacts{display:flex;flex-wrap:wrap;gap:10px 22px;font-size:15px}
+.contacts span{color:var(--faint);font-size:12px;display:block;letter-spacing:.06em;text-transform:uppercase}
+.fine{font-size:12.5px;color:var(--faint);margin:0}
+@media (prefers-reduced-motion:no-preference){.prod{transition:transform .2s ease}.prod:hover{transform:translateY(-2px)}}
+
+.language-switch{margin-left:auto;display:inline-flex;gap:4px;border:1px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.language-switch a{font:600 14px/1.4 var(--f-body);text-decoration:none;border-radius:999px;padding:5px 10px;color:var(--soft)}
+.language-switch a:hover{color:var(--ink);background:var(--sunk)}
+.language-switch a[aria-current="page"]{background:var(--sage-ink);color:var(--on-sage)}
+</style>
+<link rel="canonical" href="https://slow-shine.vercel.app/en">
+<link rel="alternate" hreflang="ru" href="https://slow-shine.vercel.app/ru">
+<link rel="alternate" hreflang="en" href="https://slow-shine.vercel.app/en">
+<link rel="alternate" hreflang="x-default" href="https://slow-shine.vercel.app/ru">
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><span class="brand">Slow Shine by Nataly</span><nav class="language-switch" aria-label="Language"><a href="/ru" lang="ru" hreflang="ru" aria-label="Русский">RU</a><a href="/en" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></nav></div>
+  <header class="hero"><span class="eyebrow" id="eyebrow"></span><h1 id="h1"></h1><p class="lede" id="lede"></p><div class="chips" id="chips"></div></header>
+  <div class="list" id="list"></div>
+  <section class="honest" id="honest"></section>
+  <section class="gifts" id="gifts"></section>
+  <section class="gifts" id="pairs"></section>
+  <section class="gc-wrap" id="giftcard"></section>
+  <section class="shelf" id="shelf"></section>
+  <section class="care" id="care"></section>
+  <figure class="book"><img src="/img/book.jpg" alt="" width="1200" height="1544" loading="lazy"><figcaption id="bookcap"></figcaption></figure>
+  <section class="deep" id="beauty"></section>
+  <section class="deep" id="deep"></section>
+  <section class="deep" id="people"></section>
+  <section class="cta" id="cta"></section>
+  <p class="fine" id="fine"></p>
+</div>
+<script>
+const t={"lang": "en", "title": "My winter kit", "eyebrow": "", "h1": "My <em>winter</em> kit", "lede": "What I take when the days are short, training goes on and my mind needs an anchor. And why.", "lbl": {"how": "How", "shop": "Shop", "soon": "Link coming soon", "choose": "Pick one"}, "items": [{"name": "Immuno Pro", "when": "14-day course", "why": "I take it as a course in the cold season. 14 sticks - a powder you stir into water.", "how": "One stick a day, in the morning, stirred into a glass of water. For adults; contains cow's milk protein.", "sci": "Zinc (14 mg per stick) contributes to the normal function of the immune system and to the protection of cells from oxidative stress. Also inside: L-glutamine, ResistAid® arabinogalactan, N-acetylcysteine, echinacea and Proferrin® lactoferrin.", "url": "https://it.siberianwellness.com/it-en/pr/immuno-pro-501832/?referral=3024922", "pname": "Immuno Pro", "img": "immuno_pro.webp", "btn": "Shop Immuno Pro"}, {"name": "Magnesium", "when": "Evening", "why": "For sleep, and to help my muscles relax after strength training. Elemvital Mg after stretching, before bed - my little ritual.", "how": "In the evening after stretching, with water. I don't double up with other magnesium products.", "sci": "Magnesium contributes to the normal functioning of the nervous system, normal muscle function and the reduction of tiredness and fatigue.", "url": "https://it.siberianwellness.com/it-en/pr/elemvital-mg-501828/?referral=3024922", "img": "elemvital_mg.webp", "alt": "Elemvital Mg", "btn": "Shop Elemvital Mg"}, {"name": "Vitamin D3", "when": "With food", "why": "I take a small dose right now to keep my levels steady while there's little sun. In the EU store my D3 is Vitamama Immunotops Family: it's from the kids' line, but it's a family formula, so adults can take it too.", "how": "With a meal that has healthy fats: fish, avocado, nuts, eggs. Vitamin D is fat-soluble. Take the adult dose on the label; the best dose is the one based on your blood test.", "sci": "Vitamin D contributes to the normal function of the immune system and to the maintenance of normal bones and muscle function.", "url": "https://it.siberianwellness.com/it-en/pr/immunotops-capsules-with-vitamin-d3-501394/?referral=3024922", "img": "immunotops.webp", "alt": "Vitamama Immunotops Family", "btn": "Shop Immunotops Family"}, {"name": "Omega-3", "when": "3-month course", "why": "For my brain and eyes. I take Omega-3 Ultra in 3-month courses.", "how": "With meals, as on the label, as a 3-month course.", "sci": "DHA contributes to the maintenance of normal brain function and normal vision (with 250 mg DHA a day). Farmed fish often has little omega-3, so I don't rely on it alone.", "url": "https://it.siberianwellness.com/it-en/pr/omega-3-ultra-501978/?referral=3024922", "img": "omega_ultra.webp", "alt": "Omega-3 Ultra", "btn": "Shop Omega-3 Ultra"}, {"name": "Collagen", "when": "Morning, empty stomach", "why": "Collagen Ultra, always in 3-month courses. Sticks are easy to take with me.", "how": "First thing after waking up, before food: one stick in a glass of water. Breakfast and my other supplements come at least 30 minutes later. 3-month course.", "sci": "With zinc, which contributes to the maintenance of normal skin, hair and nails.", "url": "https://it.siberianwellness.com/it-en/pr/collagen-ultra-501777/?referral=3024922", "img": "collagen_ultra.webp", "alt": "Collagen Ultra", "btn": "Shop Collagen Ultra"}, {"name": "Protein", "when": "Every day", "why": "Always. Ketology Vanilla goes into my porridge and baking - even brownies and waffles.", "how": "The tub says 12 servings, but I don't drink it as a full shake. I add one or two scoops to porridge or to waffle and brownie batter, so one tub lasts me well over a month. Plus protein at every meal: eggs, fish, chicken, yoghurt.", "sci": "Protein contributes to the growth and maintenance of muscle mass. Ketology also has MCTs, fibre and vitamins.", "url": "https://it.siberianwellness.com/it-en/pr/ketology-vanilla-501838/?referral=3024922", "img": "ketology.webp", "alt": "Ketology Vanilla", "btn": "Shop Ketology Vanilla"}], "honest": "<h2>Honestly</h2><p>Supplements aren't magic. Your immune system won't \"skyrocket\", and they won't cure anything. They support the basics: sleep, food, movement, light and rest.</p><p>That's what I help with in consultations: building a day where every habit fits in naturally and takes little time, so your brain adopts it more easily. Sleep, nutrition, skincare, supplements, training.</p>", "gifts": {"h2": "Gift a winter kit", "intro": "The holidays are close. A small winter kit is a gift that says “I want you to feel well”, not just “happy holidays”.", "cards": [{"name": "Immuno Pro", "img": "immuno_stick.webp", "text": "For a friend who’s always on the go in the cold season. 14 sticks, one a day.", "url": "https://it.siberianwellness.com/it-en/pr/immuno-pro-501832/?referral=3024922", "btn": "Shop Immuno Pro"}, {"name": "Collagen Ultra", "img": "collagen_stick.webp", "text": "For someone who loves skincare rituals. Pair it with a note on how to take it.", "url": "https://it.siberianwellness.com/it-en/pr/collagen-ultra-501777/?referral=3024922", "btn": "Shop Collagen Ultra"}], "ideas": ["<b>Add a little care card.</b> Tuck a card into the gift bag: what it is, when to take it and with what, how long the course is. DM me what you’re giving and to whom, and I’ll tell you what to write.", "<b>A consultation as a gift · €20.</b> A gift card for a 30-minute one-to-one intro session on sleep, food, skincare and supplements. DM me the word GIFT and I’ll send you a card to print or forward.", "<b>A gift without a box.</b> A holiday dinner with a “dinner table orchestra” and Dancing Queen in the kitchen.", "<b>A gift to yourself.</b> Start your own kit on 1 January, slowly, one habit at a time."], "note": "If you give supplements, check the person isn’t pregnant or taking medication. Food supplements are not for children unless the label says so."}, "pairs": {"h2": "Gift pairs", "plus": "+ add a little treat", "intro": "My favourite way to gift: one thing for the inside and one little ritual for the outside. These are ideas I found at Skins, the beauty store, to pair with a supplement from my kit.", "groups": [{"label": "For her", "cards": [{"name": "Glow from both sides", "sw": "Collagen Ultra", "img": "collagen_stick.webp", "text": "For someone who loves a skincare ritual. Collagen in the morning, a mask or a new cream in the evening.", "url": "https://it.siberianwellness.com/it-en/pr/collagen-ultra-501777/?referral=3024922", "btn": "Shop Collagen Ultra", "extras": [{"img": "b_bfou.webp", "brand": "bfou", "name": "Ginsengseed & PDRN mask", "url": "https://www.skins.nl"}, {"img": "b_reome.webp", "brand": "REOME", "name": "Skin Evolution set", "url": "https://www.skins.nl"}, {"img": "b_cultured.webp", "brand": "Cultured Biomecare", "name": "Discovery kit", "url": "https://www.skins.nl"}]}, {"name": "Party season", "sw": "Ketology Vanilla", "img": "ketology.webp", "text": "For the one who brings dessert. Protein brownies for the party, and something to sparkle in.", "url": "https://it.siberianwellness.com/it-en/pr/ketology-vanilla-501838/?referral=3024922", "btn": "Shop Ketology", "extras": [{"img": "b_westman_cheeks.webp", "brand": "Westman Atelier", "name": "Baby Cheeks & Lit Up duo", "url": "https://www.skins.nl"}, {"img": "b_westman_party.webp", "brand": "Westman Atelier", "name": "Petite party set", "url": "https://www.skins.nl"}, {"img": "b_lauramercier.webp", "brand": "Laura Mercier", "name": "Mini Caviar Stick trio", "url": "https://www.skins.nl"}, {"img": "b_gitti.webp", "brand": "gitti", "name": "Mini nail colour set", "url": "https://www.skins.nl"}, {"img": "b_fugazzi.webp", "brand": "Fugazzi", "name": "Angel Dust hair mist", "url": "https://www.skins.nl"}]}, {"name": "Calm evenings", "sw": "Elemvital Mg", "img": "elemvital_mg.webp", "text": "For a friend who needs to slow down. Magnesium after stretching, a candle and a favourite scent.", "url": "https://it.siberianwellness.com/it-en/pr/elemvital-mg-501828/?referral=3024922", "btn": "Shop Elemvital Mg", "extras": [{"img": "b_diptyque.webp", "brand": "Diptyque", "name": "Sapin candle", "url": "https://www.skins.nl"}, {"img": "b_lelabo.webp", "brand": "Le Labo", "name": "Discovery minis", "url": "https://www.skins.nl"}]}]}, {"label": "For him", "cards": [{"name": "Wind-down", "sw": "Elemvital Mg", "img": "elemvital_mg.webp", "text": "For the one who trains hard and sleeps badly. Magnesium in the evening, a warm shower, incense instead of a screen.", "url": "https://it.siberianwellness.com/it-en/pr/elemvital-mg-501828/?referral=3024922", "btn": "Shop Elemvital Mg", "extras": [{"img": "b_elemense.webp", "brand": "elemense", "name": "Tetsukon incense", "url": "https://www.skins.nl"}, {"img": "b_acne.webp", "brand": "Acne Studios par Frédéric Malle", "name": "Body wash", "url": "https://www.skins.nl"}]}, {"name": "Cold-season care", "sw": "Immuno Pro", "img": "immuno_stick.webp", "text": "For the one who’s always on the go in winter. One stick a day, plus care for winter-dry hands and face.", "url": "https://it.siberianwellness.com/it-en/pr/immuno-pro-501832/?referral=3024922", "btn": "Shop Immuno Pro", "extras": [{"img": "b_aesop.webp", "brand": "Aesop", "name": "Reverence hand wash", "url": "https://www.skins.nl"}, {"img": "b_thegrey.webp", "brand": "The Grey", "name": "3 in 1 face cream", "url": "https://www.skins.nl"}]}, {"name": "Gym and grooming", "sw": "Omega-3 Ultra", "img": "omega_ultra.webp", "text": "For the sporty one. A 3-month omega course and a warm signature scent.", "url": "https://it.siberianwellness.com/it-en/pr/omega-3-ultra-501978/?referral=3024922", "btn": "Shop Omega-3 Ultra", "extras": [{"img": "b_skins_layer.webp", "brand": "Skins", "name": "Layer+ Ambery", "url": "https://www.skins.nl"}]}]}], "note": "I’m not affiliated with Skins or any of these brands and I don’t earn from these links. They’re just ideas to go with the supplements. Product names and photos belong to their brands. DM me if you’d like help choosing."}, "gc": {"h3": "Consultation gift card", "kicker": "Gift card · 30-minute intro session", "h1": "Time for <em>you</em>", "desc": "A 30-minute one-to-one online session on sleep, food, skincare and supplements.", "foot": "€20 · valid 6 months", "forL": "For", "fromL": "from", "f1": "Who is it for", "f2": "From", "f4": "Your email for the invoice", "f3": "Your contact", "f3ph": "Instagram, WhatsApp or email", "btn": "Order a gift card", "dm": "https://ig.me/m/nataliachiriateva", "msg": "Hi Nataly! I’d like a consultation gift card (€20).\nFor: {to}\nFrom: {from}\nEmail for the invoice: {email}\nMy contact: {contact}", "note": "Type the names and the card fills in. Tap the button: your request is copied and my Instagram DMs open in a new tab, so you just paste and send. You’ll get an invoice by email and, once paid, the card as a PDF.", "done": "Done: your request is copied. Paste it into the DM that just opened and send. Once paid, I’ll send the card as a PDF.", "manual": "Copy the request below and send it to me on Instagram @nataliachiriateva."}, "shelf": {"h2": "Also on my shelf", "intro": "Not for everyone, so they’re not in my main kit. DM me and I’ll tell you who they suit.", "items": [{"img": "formula4.webp", "name": "Formula 4 N.V.M.N.", "note": "antioxidant formula"}, {"img": "elemvital_fe.webp", "name": "Elemvital Fe", "note": "iron - only after a blood test →", "url": "https://it.siberianwellness.com/it-en/pr/elemvital-fe-501911/?referral=3024922"}]}, "care": "<h2>Your mind feels winter too</h2><p>When there's little sun, it matters even more to notice how you feel.</p><ul><li>Morning light: 15–20 minutes outside early in the day.</li><li>Movement and time in nature - even a short walk.</li><li>People who feel easy - meet up, call.</li><li>If low mood lasts more than two weeks, talk to a doctor or therapist. That's self-care too.</li></ul>", "bookcap": "What I'm reading this winter: The School of Life, Mind & Body - physical exercises for the mind and mental exercises for the body.", "beauty": "<h2>The mirror, through a kind artist's eyes</h2><p>In The School of Life's <i>Mind &amp; Body</i> there's a story about the painter Whistler. In 1871 he painted his mother. In the mirror she may have seen a tired face and a frown. Her son saw steady eyes, softness and someone who really listened. A great portrait doesn't flatter us; it tells us the kinder truth.</p><p>Beauty changes, too: in the 18th century, people greeted their first grey hair with pride. So I care for my skin and take collagen not because something is wrong with me, but out of respect. Slowly and gently, not as a fight with age.</p><p class=\"q\">Try it tonight while you put on your cream: find three warm details in your face instead of three flaws.</p>", "deep": "<h2>Living deeper, not just longer</h2><blockquote>“We are not short of time. What we're truly short of is affection, open-heartedness, kindness and tolerance.”<cite>The School of Life, <i>Mind &amp; Body</i>, chapter “Mortality”</cite></blockquote><p>This winter I'm reading this book. In it, the old prince in Lampedusa's <i>The Leopard</i> counts how much of his life he truly lived, and it adds up to a year or two. I don't take supplements, sleep well and train to add years. I do it so my days have energy for what matters: people, curiosity and quiet moments.</p><p>My favourite one is early morning: the silence and the sky. Try this at bedtime: imagine rising above your home, your city, the planet. From up there, a lot of worries lose their urgency.</p><p class=\"q\">Which three moments this year felt truly lived? Tell me, I'd love to know.</p>", "people": "<h2>People are a vitamin too</h2><p>In winter we hide at home, but the brain needs people as much as light and magnesium. The same book has seven “sociability exercises”. My favourites for winter evenings:</p><ul><li><b>Dance badly.</b> Put on Dancing Queen and dance in the kitchen. Looking silly isn't the risk; it's the point.</li><li><b>Dinner table orchestra.</b> One person taps the table, another taps a glass with a fork, someone hums “na-na-na”. A minute later it's hard to stay annoyed.</li><li><b>Lying-down conversation.</b> After dinner, lie on blankets, dim the lights and take turns finishing “What I'd love more than anything is…”. Without eye contact, it's easier to be honest.</li><li><b>The hand of the other.</b> With their consent, hold someone's hand for a minute and really look at it: the lines, the veins, the nails. These hands have wiped away tears and held a parent's hand. Artists have long known that hands tell a whole life story.</li></ul><div class=\"arts\"><figure><img src=\"/img/art_adam.webp\" alt=\"Michelangelo, The Creation of Adam, c. 1508–1512\" loading=\"lazy\"><figcaption>Michelangelo, The Creation of Adam, c. 1508–1512</figcaption></figure><figure><img src=\"/img/art_giotto.webp\" alt=\"Giotto, Noli me tangere, c. 1305\" loading=\"lazy\"><figcaption>Giotto, Noli me tangere, c. 1305</figcaption></figure><figure><img src=\"/img/art_degas.webp\" alt=\"Edgar Degas, Study of Hands, c. 1860\" loading=\"lazy\"><figcaption>Edgar Degas, Study of Hands, c. 1860</figcaption></figure></div><p class=\"q\">One real-life meet-up a week is my winter “supplement” without a capsule. Who will you see this week?</p>", "cta": "<h2>Want your own kit?</h2><p>DM me the word below and I'll tell you where I'd start for you, or book you in for a consultation.</p><div class=\"code\">WINTER</div><div class=\"contacts\"><div><span>Instagram</span>@nataliachiriateva</div></div>", "fine": "This is my personal experience, not medical advice. Food supplements are not a substitute for a varied, balanced diet and a healthy lifestyle. If you're pregnant, breastfeeding, have a medical condition or take medication, talk to your doctor first. Links: Siberian Wellness EU store (Italy) with code 3024922. © 2026 Slow Shine by Nataly."};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const $=id=>document.getElementById(id);
+document.documentElement.lang=t.lang;
+$('eyebrow').textContent=t.eyebrow;$('h1').innerHTML=t.h1;$('lede').textContent=t.lede;
+$('chips').innerHTML=t.items.map(i=>'<span>'+esc(i.chip||i.name)+'</span>').join('');
+$('list').innerHTML=t.items.map(it=>
+ '<article class="prod'+(it.img?'':' noimg')+'">'+(it.img?'<div class="pic"><img src="/img/'+it.img+'" alt="'+esc(it.alt||it.name)+'" loading="lazy"></div>':'')+
+ '<div class="head"><h2>'+esc(it.name)+'</h2><span class="when">'+esc(it.when)+'</span></div>'+
+ '<p class="why">'+esc(it.why)+'</p>'+
+ '<dl class="rows"><dt>'+esc(t.lbl.how)+'</dt><dd>'+esc(it.how)+'</dd></dl>'+
+ '<p class="science">'+esc(it.sci)+'</p>'+
+ (it.options?'<div class="opts"><span class="optl">'+esc(t.lbl.choose)+'</span>'+it.options.map(o=>'<'+(o.url?'a href="'+esc(o.url)+'" target="_blank" rel="noopener"':'div')+' class="opt">'+(o.img?'<img src="/img/'+o.img+'" alt="" loading="lazy">':'<i class="noimg"></i>')+'<span><b>'+esc(o.name)+'</b><small>'+esc(o.note)+'</small></span></'+(o.url?'a':'div')+'>').join('')+'</div>':'')+
+ (it.options?'':'<div class="btns">'+(it.url?'<a class="btn" href="'+esc(it.url)+'" target="_blank" rel="noopener">'+esc(it.btn||t.lbl.shop)+' →</a>':'<span class="btn soon">'+esc(it.btn||t.lbl.soon)+'</span>')+(it.set_url?'<a class="btn ghost" href="'+esc(it.set_url)+'" target="_blank" rel="noopener">'+esc(it.set_btn)+' →</a>':'')+'</div>')+'</article>').join('');
+const g=t.gifts;
+$('gifts').innerHTML='<h2>'+g.h2+'</h2><p>'+g.intro+'</p>'+
+ (g.cards.length?'<div class="ggrid">'+g.cards.map(c=>'<div class="gcard">'+(c.img?'<img src="/img/'+c.img+'" alt="" loading="lazy">':'')+'<b>'+esc(c.name)+'</b>'+(c.price?'<span class="price">'+esc(c.price)+(c.old?'<s>'+esc(c.old)+'</s>':'')+'</span>':'')+'<p>'+esc(c.text)+'</p>'+(c.url?'<a class="btn" href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.btn)+' →</a>':(c.btn?'<span class="btn soon">'+esc(c.btn)+'</span>':''))+'</div>').join('')+'</div>':'')+
+ '<ul class="ideas">'+g.ideas.map(i=>'<li>'+i+'</li>').join('')+'</ul><p class="note">'+g.note+'</p>';
+if(t.pairs){const q=t.pairs;$('pairs').innerHTML='<h2>'+q.h2+'</h2><p>'+q.intro+'</p><div class="ptabs">'+q.groups.map((g,k)=>'<button type="button" class="chip" data-g="'+k+'" aria-pressed="'+(k===0)+'">'+esc(g.label)+'</button>').join('')+'</div>'+q.groups.map((g,k)=>'<div class="pairs" data-gp="'+k+'"'+(k?' hidden':'')+'>'+g.cards.map(c=>'<div class="pcard2"><div class="ptop"><img src="/img/'+c.img+'" alt="" loading="lazy"><div><span class="eyebrow2">'+esc(c.name)+'</span><b>'+esc(c.sw)+'</b><p>'+c.text+'</p><a class="btn" href="'+esc(c.url)+'" target="_blank" rel="noopener">'+esc(c.btn)+' →</a></div></div><span class="plus">'+esc(q.plus)+'</span><div class="xrow">'+c.extras.map(x=>'<a class="xitem" href="'+esc(x.url)+'" target="_blank" rel="noopener"><img src="/img/'+x.img+'" alt="" loading="lazy"><span><small>'+esc(x.brand)+'</small>'+esc(x.name)+'</span></a>').join('')+'</div></div>').join('')+'</div>').join('')+'<p class="note">'+q.note+'</p>';document.querySelectorAll('.ptabs .chip').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.ptabs .chip').forEach(x=>x.setAttribute('aria-pressed',x===btn));document.querySelectorAll('[data-gp]').forEach(p=>p.hidden=p.dataset.gp!==btn.dataset.g);}));}else{$('pairs').remove();}
+if(t.gc){const c=t.gc;$('giftcard').innerHTML='<h3>'+c.h3+'</h3><div class="card"><div class="brand">Slow Shine by Nataly</div><div class="mid"><span class="kicker">'+c.kicker+'</span><h1>'+c.h1+'</h1><p class="desc">'+c.desc+'</p></div><div class="foot"><span>'+c.forL+' <b id="gcTo">____</b> · '+c.fromL+' <b id="gcFrom">____</b></span><span>'+c.foot+'</span></div></div>'+
+'<form class="gcform" id="gcForm" autocomplete="off"><label>'+c.f1+'<input name="to" maxlength="40" required></label><label>'+c.f2+'<input name="from" maxlength="40" required></label>'+(c.f4?'<label class="wide">'+c.f4+'<input name="email" type="email" maxlength="80" required placeholder="name@email.com"></label>':'')+'<label class="wide">'+c.f3+'<input name="contact" maxlength="80" placeholder="'+c.f3ph+'"></label><button class="btn" type="submit">'+c.btn+' →</button></form><p class="gcnote" id="gcNote">'+c.note+'</p><textarea id="gcMsg" class="gcmsg" aria-label="Your gift card request" readonly hidden></textarea>';
+const f=$('gcForm');f.addEventListener('input',()=>{$('gcTo').textContent=f.to.value.trim()||'____';$('gcFrom').textContent=f.from.value.trim()||'____';});
+f.addEventListener('submit',ev=>{
+  ev.preventDefault();
+  const values=Object.fromEntries(['to','from','contact','email'].map(name=>[name,(f.elements.namedItem(name)?.value||'').trim()]));
+  values.contact=values.contact||'-';
+  const msg=c.msg.replace(/\{(to|from|contact|email)\}/g,(_,name)=>values[name]);
+  const ta=$('gcMsg');ta.value=msg;ta.hidden=false;
+  $('gcNote').textContent=c.manual;
+  let copy;
+  try{copy=navigator.clipboard.writeText(msg);}catch(e){}
+  window.open(c.dm,'_blank','noopener');
+  if(copy)copy.then(()=>{$('gcNote').textContent=c.done;},()=>{});
+});
+}else{$('giftcard').remove();}
+const s=t.shelf;
+$('shelf').innerHTML='<h2>'+s.h2+'</h2><p>'+s.intro+'</p><div class="srow">'+s.items.map(i=>'<'+(i.url?'a href="'+esc(i.url)+'" target="_blank" rel="noopener"':'div')+' class="sitem"><img src="/img/'+i.img+'" alt="" loading="lazy"><span>'+esc(i.name)+'<small>'+esc(i.note)+'</small></span></'+(i.url?'a':'div')+'>').join('')+'</div>';
+['honest','care','beauty','deep','people','cta'].forEach(k=>$(k).innerHTML=t[k]);
+$('bookcap').textContent=t.bookcap;$('fine').textContent=t.fine;
+</script>
+
+
+</body>
+</html>

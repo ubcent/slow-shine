@@ -2,5 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "framework": null,
   "buildCommand": "npm run build",
-  "outputDirectory": "dist"
+  "outputDirectory": "dist",
+  "trailingSlash": false,
+  "redirects": [
+    { "source": "/", "destination": "/ru", "permanent": true }
+  ],
+  "rewrites": [
+    { "source": "/ru", "destination": "/ru/index.html" },
+    { "source": "/en", "destination": "/en/index.html" }
+  ]
 }

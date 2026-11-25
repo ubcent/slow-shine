@@ -5,8 +5,9 @@ import { fileURLToPath } from 'node:url';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const imageRoot = resolve(root, 'img');
-const rootFiles = new Set(['index.html', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']);
-const rootFilePaths = new Set([...rootFiles].map(file => resolve(root, file)));
+const pageRoutes = new Map([['/ru', 'ru/index.html'], ['/en', 'en/index.html']]);
+const publicFiles = new Set(['index.html', ...pageRoutes.values(), 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']);
+const publicFilePaths = new Set([...publicFiles].map(file => resolve(root, file)));
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || '127.0.0.1';
 const types = {
@@ -28,16 +29,24 @@ const server = createServer(async (request, response) => {
   }
 
   try {
-    const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);
-    const relativePath = pathname === '/' ? 'index.html' : pathname.slice(1);
-    if (!rootFiles.has(relativePath) && !relativePath.startsWith('img/')) {
+    const url = new URL(request.url, 'http://localhost');
+    const pathname = decodeURIComponent(url.pathname);
+    const redirectPath = pathname === '/' ? '/ru' : /^\/(ru|en)\/$/.test(pathname) ? pathname.slice(0, -1) : null;
+    if (redirectPath) {
+      response.writeHead(308, { Location: redirectPath + url.search });
+      response.end();
+      return;
+    }
+
+    const relativePath = pageRoutes.get(pathname) || pathname.slice(1);
+    if (!publicFiles.has(relativePath) && !relativePath.startsWith('img/')) {
       response.writeHead(404);
       response.end('Not found');
       return;
     }
 
     const path = await realpath(resolve(root, relativePath));
-    if (!rootFilePaths.has(path) && !path.startsWith(imageRoot + sep)) {
+    if (!publicFilePaths.has(path) && !path.startsWith(imageRoot + sep)) {
       response.writeHead(404);
       response.end('Not found');
       return;

@@ -9,6 +9,8 @@ await mkdir(output, { recursive: true });
 for (const file of ['index.html', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']) {
   await cp(new URL(file, root), new URL(file, output));
 }
-await cp(new URL('img/', root), new URL('img/', output), { recursive: true });
+for (const directory of ['ru/', 'en/', 'img/']) {
+  await cp(new URL(directory, root), new URL(directory, output), { recursive: true });
+}
 
 console.log(`Static site built: ${fileURLToPath(output)}`);
