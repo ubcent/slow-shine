@@ -5,13 +5,15 @@ import { fileURLToPath } from 'node:url';
 
 const root = await realpath(fileURLToPath(new URL('../', import.meta.url)));
 const imageRoot = resolve(root, 'img');
-const pageRoutes = new Map([['/ru', 'ru/index.html'], ['/en', 'en/index.html']]);
-const publicFiles = new Set(['index.html', ...pageRoutes.values(), 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']);
+const pageRoutes = new Map([['/ru', 'ru/index.html'], ['/eu', 'eu/index.html']]);
+const publicFiles = new Set(['index.html', ...pageRoutes.values(), 'eu/site.js', 'eu/content.en.json', 'eu/content.ru.json', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']);
 const publicFilePaths = new Set([...publicFiles].map(file => resolve(root, file)));
 const port = Number(process.env.PORT || 3000);
 const host = process.env.HOST || '127.0.0.1';
 const types = {
   '.html': 'text/html; charset=utf-8',
+  '.js': 'text/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8',
   '.webp': 'image/webp',
   '.jpg': 'image/jpeg',
   '.jpeg': 'image/jpeg',
@@ -31,7 +33,9 @@ const server = createServer(async (request, response) => {
   try {
     const url = new URL(request.url, 'http://localhost');
     const pathname = decodeURIComponent(url.pathname);
-    const redirectPath = pathname === '/' ? '/ru' : /^\/(ru|en)\/$/.test(pathname) ? pathname.slice(0, -1) : null;
+    const redirectPath = pathname === '/' ? '/ru'
+      : /^\/en\/?$/.test(pathname) ? '/eu'
+      : /^\/(ru|eu)\/$/.test(pathname) ? pathname.slice(0, -1) : null;
     if (redirectPath) {
       response.writeHead(308, { Location: redirectPath + url.search });
       response.end();

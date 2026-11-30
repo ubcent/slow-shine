@@ -9,7 +9,7 @@ await mkdir(output, { recursive: true });
 for (const file of ['index.html', 'favicon.svg', 'favicon.ico', 'apple-touch-icon.png']) {
   await cp(new URL(file, root), new URL(file, output));
 }
-for (const directory of ['ru/', 'en/', 'img/']) {
+for (const directory of ['ru/', 'eu/', 'img/']) {
   await cp(new URL(directory, root), new URL(directory, output), { recursive: true });
 }
 

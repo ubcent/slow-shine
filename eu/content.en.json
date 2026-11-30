@@ -1,0 +1,321 @@
+{
+  "lang": "en",
+  "title": "My winter kit",
+  "eyebrow": "",
+  "h1": "My <em>winter</em> kit",
+  "lede": "What I take when the days are short, training goes on and my mind needs an anchor. And why.",
+  "lbl": {
+    "how": "How",
+    "shop": "Shop",
+    "soon": "Link coming soon",
+    "choose": "Pick one"
+  },
+  "items": [
+    {
+      "name": "Immuno Pro",
+      "when": "14-day course",
+      "why": "I take it as a course in the cold season. 14 sticks - a powder you stir into water.",
+      "how": "One stick a day, in the morning, stirred into a glass of water. For adults; contains cow's milk protein.",
+      "sci": "Zinc (14 mg per stick) contributes to the normal function of the immune system and to the protection of cells from oxidative stress. Also inside: L-glutamine, ResistAid® arabinogalactan, N-acetylcysteine, echinacea and Proferrin® lactoferrin.",
+      "url": "https://it.siberianwellness.com/it-en/pr/immuno-pro-501832/?referral=3024922",
+      "pname": "Immuno Pro",
+      "img": "immuno_pro.webp",
+      "btn": "Shop Immuno Pro"
+    },
+    {
+      "name": "Magnesium",
+      "when": "Evening",
+      "why": "For sleep, and to help my muscles relax after strength training. Elemvital Mg after stretching, before bed - my little ritual.",
+      "how": "In the evening after stretching, with water. I don't double up with other magnesium products.",
+      "sci": "Magnesium contributes to the normal functioning of the nervous system, normal muscle function and the reduction of tiredness and fatigue.",
+      "url": "https://it.siberianwellness.com/it-en/pr/elemvital-mg-501828/?referral=3024922",
+      "img": "elemvital_mg.webp",
+      "alt": "Elemvital Mg",
+      "btn": "Shop Elemvital Mg"
+    },
+    {
+      "name": "Vitamin D3",
+      "when": "With food",
+      "why": "I take a small dose right now to keep my levels steady while there's little sun. In the EU store my D3 is Vitamama Immunotops Family: it's from the kids' line, but it's a family formula, so adults can take it too.",
+      "how": "With a meal that has healthy fats: fish, avocado, nuts, eggs. Vitamin D is fat-soluble. Take the adult dose on the label; the best dose is the one based on your blood test.",
+      "sci": "Vitamin D contributes to the normal function of the immune system and to the maintenance of normal bones and muscle function.",
+      "url": "https://it.siberianwellness.com/it-en/pr/immunotops-capsules-with-vitamin-d3-501394/?referral=3024922",
+      "img": "immunotops.webp",
+      "alt": "Vitamama Immunotops Family",
+      "btn": "Shop Immunotops Family"
+    },
+    {
+      "name": "Omega-3",
+      "when": "3-month course",
+      "why": "For my brain and eyes. I take Omega-3 Ultra in 3-month courses.",
+      "how": "With meals, as on the label, as a 3-month course.",
+      "sci": "DHA contributes to the maintenance of normal brain function and normal vision (with 250 mg DHA a day). Farmed fish often has little omega-3, so I don't rely on it alone.",
+      "url": "https://it.siberianwellness.com/it-en/pr/omega-3-ultra-501978/?referral=3024922",
+      "img": "omega_ultra.webp",
+      "alt": "Omega-3 Ultra",
+      "btn": "Shop Omega-3 Ultra"
+    },
+    {
+      "name": "Collagen",
+      "when": "Morning, empty stomach",
+      "why": "Collagen Ultra, always in 3-month courses. Sticks are easy to take with me.",
+      "how": "First thing after waking up, before food: one stick in a glass of water. Breakfast and my other supplements come at least 30 minutes later. 3-month course.",
+      "sci": "With zinc, which contributes to the maintenance of normal skin, hair and nails.",
+      "url": "https://it.siberianwellness.com/it-en/pr/collagen-ultra-501777/?referral=3024922",
+      "img": "collagen_ultra.webp",
+      "alt": "Collagen Ultra",
+      "btn": "Shop Collagen Ultra"
+    },
+    {
+      "name": "Protein",
+      "when": "Every day",
+      "why": "Always. Ketology Vanilla goes into my porridge and baking - even brownies and waffles.",
+      "how": "The tub says 12 servings, but I don't drink it as a full shake. I add one or two scoops to porridge or to waffle and brownie batter, so one tub lasts me well over a month. Plus protein at every meal: eggs, fish, chicken, yoghurt.",
+      "sci": "Protein contributes to the growth and maintenance of muscle mass. Ketology also has MCTs, fibre and vitamins.",
+      "url": "https://it.siberianwellness.com/it-en/pr/ketology-vanilla-501838/?referral=3024922",
+      "img": "ketology.webp",
+      "alt": "Ketology Vanilla",
+      "btn": "Shop Ketology Vanilla"
+    }
+  ],
+  "honest": "<h2>Honestly</h2><p>Supplements aren't magic. Your immune system won't \"skyrocket\", and they won't cure anything. They support the basics: sleep, food, movement, light and rest.</p><p>That's what I help with in consultations: building a day where every habit fits in naturally and takes little time, so your brain adopts it more easily. Sleep, nutrition, skincare, supplements, training.</p>",
+  "gifts": {
+    "h2": "Gift a winter kit",
+    "intro": "The holidays are close. A small winter kit is a gift that says “I want you to feel well”, not just “happy holidays”.",
+    "cards": [
+      {
+        "name": "Immuno Pro",
+        "img": "immuno_stick.webp",
+        "text": "For a friend who’s always on the go in the cold season. 14 sticks, one a day.",
+        "url": "https://it.siberianwellness.com/it-en/pr/immuno-pro-501832/?referral=3024922",
+        "btn": "Shop Immuno Pro"
+      },
+      {
+        "name": "Collagen Ultra",
+        "img": "collagen_stick.webp",
+        "text": "For someone who loves skincare rituals. Pair it with a note on how to take it.",
+        "url": "https://it.siberianwellness.com/it-en/pr/collagen-ultra-501777/?referral=3024922",
+        "btn": "Shop Collagen Ultra"
+      }
+    ],
+    "ideas": [
+      "<b>Add a little care card.</b> Tuck a card into the gift bag: what it is, when to take it and with what, how long the course is. DM me what you’re giving and to whom, and I’ll tell you what to write.",
+      "<b>A consultation as a gift · €20.</b> A gift card for a 30-minute one-to-one intro session on sleep, food, skincare and supplements. DM me the word GIFT and I’ll send you a card to print or forward.",
+      "<b>A gift without a box.</b> A holiday dinner with a “dinner table orchestra” and Dancing Queen in the kitchen.",
+      "<b>A gift to yourself.</b> Start your own kit on 1 January, slowly, one habit at a time."
+    ],
+    "note": "If you give supplements, check the person isn’t pregnant or taking medication. Food supplements are not for children unless the label says so."
+  },
+  "pairs": {
+    "h2": "Gift pairs",
+    "plus": "+ add a little treat",
+    "intro": "My favourite way to gift: one thing for the inside and one little ritual for the outside. These are ideas I found at Skins, the beauty store, to pair with a supplement from my kit.",
+    "groups": [
+      {
+        "label": "For her",
+        "cards": [
+          {
+            "name": "Glow from both sides",
+            "sw": "Collagen Ultra",
+            "img": "collagen_stick.webp",
+            "text": "For someone who loves a skincare ritual. Collagen in the morning, a mask or a new cream in the evening.",
+            "url": "https://it.siberianwellness.com/it-en/pr/collagen-ultra-501777/?referral=3024922",
+            "btn": "Shop Collagen Ultra",
+            "extras": [
+              {
+                "img": "b_bfou.webp",
+                "brand": "bfou",
+                "name": "Ginsengseed & PDRN mask",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_reome.webp",
+                "brand": "REOME",
+                "name": "Skin Evolution set",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_cultured.webp",
+                "brand": "Cultured Biomecare",
+                "name": "Discovery kit",
+                "url": "https://www.skins.nl"
+              }
+            ]
+          },
+          {
+            "name": "Party season",
+            "sw": "Ketology Vanilla",
+            "img": "ketology.webp",
+            "text": "For the one who brings dessert. Protein brownies for the party, and something to sparkle in.",
+            "url": "https://it.siberianwellness.com/it-en/pr/ketology-vanilla-501838/?referral=3024922",
+            "btn": "Shop Ketology",
+            "extras": [
+              {
+                "img": "b_westman_cheeks.webp",
+                "brand": "Westman Atelier",
+                "name": "Baby Cheeks & Lit Up duo",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_westman_party.webp",
+                "brand": "Westman Atelier",
+                "name": "Petite party set",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_lauramercier.webp",
+                "brand": "Laura Mercier",
+                "name": "Mini Caviar Stick trio",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_gitti.webp",
+                "brand": "gitti",
+                "name": "Mini nail colour set",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_fugazzi.webp",
+                "brand": "Fugazzi",
+                "name": "Angel Dust hair mist",
+                "url": "https://www.skins.nl"
+              }
+            ]
+          },
+          {
+            "name": "Calm evenings",
+            "sw": "Elemvital Mg",
+            "img": "elemvital_mg.webp",
+            "text": "For a friend who needs to slow down. Magnesium after stretching, a candle and a favourite scent.",
+            "url": "https://it.siberianwellness.com/it-en/pr/elemvital-mg-501828/?referral=3024922",
+            "btn": "Shop Elemvital Mg",
+            "extras": [
+              {
+                "img": "b_diptyque.webp",
+                "brand": "Diptyque",
+                "name": "Sapin candle",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_lelabo.webp",
+                "brand": "Le Labo",
+                "name": "Discovery minis",
+                "url": "https://www.skins.nl"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "For him",
+        "cards": [
+          {
+            "name": "Wind-down",
+            "sw": "Elemvital Mg",
+            "img": "elemvital_mg.webp",
+            "text": "For the one who trains hard and sleeps badly. Magnesium in the evening, a warm shower, incense instead of a screen.",
+            "url": "https://it.siberianwellness.com/it-en/pr/elemvital-mg-501828/?referral=3024922",
+            "btn": "Shop Elemvital Mg",
+            "extras": [
+              {
+                "img": "b_elemense.webp",
+                "brand": "elemense",
+                "name": "Tetsukon incense",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_acne.webp",
+                "brand": "Acne Studios par Frédéric Malle",
+                "name": "Body wash",
+                "url": "https://www.skins.nl"
+              }
+            ]
+          },
+          {
+            "name": "Cold-season care",
+            "sw": "Immuno Pro",
+            "img": "immuno_stick.webp",
+            "text": "For the one who’s always on the go in winter. One stick a day, plus care for winter-dry hands and face.",
+            "url": "https://it.siberianwellness.com/it-en/pr/immuno-pro-501832/?referral=3024922",
+            "btn": "Shop Immuno Pro",
+            "extras": [
+              {
+                "img": "b_aesop.webp",
+                "brand": "Aesop",
+                "name": "Reverence hand wash",
+                "url": "https://www.skins.nl"
+              },
+              {
+                "img": "b_thegrey.webp",
+                "brand": "The Grey",
+                "name": "3 in 1 face cream",
+                "url": "https://www.skins.nl"
+              }
+            ]
+          },
+          {
+            "name": "Gym and grooming",
+            "sw": "Omega-3 Ultra",
+            "img": "omega_ultra.webp",
+            "text": "For the sporty one. A 3-month omega course and a warm signature scent.",
+            "url": "https://it.siberianwellness.com/it-en/pr/omega-3-ultra-501978/?referral=3024922",
+            "btn": "Shop Omega-3 Ultra",
+            "extras": [
+              {
+                "img": "b_skins_layer.webp",
+                "brand": "Skins",
+                "name": "Layer+ Ambery",
+                "url": "https://www.skins.nl"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "I’m not affiliated with Skins or any of these brands and I don’t earn from these links. They’re just ideas to go with the supplements. Product names and photos belong to their brands. DM me if you’d like help choosing."
+  },
+  "gc": {
+    "h3": "Consultation gift card",
+    "kicker": "Gift card · 30-minute intro session",
+    "h1": "Time for <em>you</em>",
+    "desc": "A 30-minute one-to-one online session on sleep, food, skincare and supplements.",
+    "foot": "€20 · valid 6 months",
+    "forL": "For",
+    "fromL": "from",
+    "f1": "Who is it for",
+    "f2": "From",
+    "f4": "Your email for the invoice",
+    "f3": "Your contact",
+    "f3ph": "Instagram, WhatsApp or email",
+    "btn": "Order a gift card",
+    "dm": "https://ig.me/m/nataliachiriateva",
+    "msg": "Hi Nataly! I’d like a consultation gift card (€20).\nFor: {to}\nFrom: {from}\nEmail for the invoice: {email}\nMy contact: {contact}",
+    "note": "Type the names and the card fills in. Tap the button: your request is copied and my Instagram DMs open in a new tab, so you just paste and send. You’ll get an invoice by email and, once paid, the card as a PDF.",
+    "done": "Done: your request is copied. Paste it into the DM that just opened and send. Once paid, I’ll send the card as a PDF.",
+    "manual": "Copy the request below and send it to me on Instagram @nataliachiriateva."
+  },
+  "shelf": {
+    "h2": "Also on my shelf",
+    "intro": "Not for everyone, so they’re not in my main kit. DM me and I’ll tell you who they suit.",
+    "items": [
+      {
+        "img": "formula4.webp",
+        "name": "Formula 4 N.V.M.N.",
+        "note": "antioxidant formula"
+      },
+      {
+        "img": "elemvital_fe.webp",
+        "name": "Elemvital Fe",
+        "note": "iron - only after a blood test →",
+        "url": "https://it.siberianwellness.com/it-en/pr/elemvital-fe-501911/?referral=3024922"
+      }
+    ]
+  },
+  "care": "<h2>Your mind feels winter too</h2><p>When there's little sun, it matters even more to notice how you feel.</p><ul><li>Morning light: 15–20 minutes outside early in the day.</li><li>Movement and time in nature - even a short walk.</li><li>People who feel easy - meet up, call.</li><li>If low mood lasts more than two weeks, talk to a doctor or therapist. That's self-care too.</li></ul>",
+  "bookcap": "What I'm reading this winter: The School of Life, Mind & Body - physical exercises for the mind and mental exercises for the body.",
+  "beauty": "<h2>The mirror, through a kind artist's eyes</h2><p>In The School of Life's <i>Mind &amp; Body</i> there's a story about the painter Whistler. In 1871 he painted his mother. In the mirror she may have seen a tired face and a frown. Her son saw steady eyes, softness and someone who really listened. A great portrait doesn't flatter us; it tells us the kinder truth.</p><p>Beauty changes, too: in the 18th century, people greeted their first grey hair with pride. So I care for my skin and take collagen not because something is wrong with me, but out of respect. Slowly and gently, not as a fight with age.</p><p class=\"q\">Try it tonight while you put on your cream: find three warm details in your face instead of three flaws.</p>",
+  "deep": "<h2>Living deeper, not just longer</h2><blockquote>“We are not short of time. What we're truly short of is affection, open-heartedness, kindness and tolerance.”<cite>The School of Life, <i>Mind &amp; Body</i>, chapter “Mortality”</cite></blockquote><p>This winter I'm reading this book. In it, the old prince in Lampedusa's <i>The Leopard</i> counts how much of his life he truly lived, and it adds up to a year or two. I don't take supplements, sleep well and train to add years. I do it so my days have energy for what matters: people, curiosity and quiet moments.</p><p>My favourite one is early morning: the silence and the sky. Try this at bedtime: imagine rising above your home, your city, the planet. From up there, a lot of worries lose their urgency.</p><p class=\"q\">Which three moments this year felt truly lived? Tell me, I'd love to know.</p>",
+  "people": "<h2>People are a vitamin too</h2><p>In winter we hide at home, but the brain needs people as much as light and magnesium. The same book has seven “sociability exercises”. My favourites for winter evenings:</p><ul><li><b>Dance badly.</b> Put on Dancing Queen and dance in the kitchen. Looking silly isn't the risk; it's the point.</li><li><b>Dinner table orchestra.</b> One person taps the table, another taps a glass with a fork, someone hums “na-na-na”. A minute later it's hard to stay annoyed.</li><li><b>Lying-down conversation.</b> After dinner, lie on blankets, dim the lights and take turns finishing “What I'd love more than anything is…”. Without eye contact, it's easier to be honest.</li><li><b>The hand of the other.</b> With their consent, hold someone's hand for a minute and really look at it: the lines, the veins, the nails. These hands have wiped away tears and held a parent's hand. Artists have long known that hands tell a whole life story.</li></ul><div class=\"arts\"><figure><img src=\"/img/art_adam.webp\" alt=\"Michelangelo, The Creation of Adam, c. 1508–1512\" loading=\"lazy\"><figcaption>Michelangelo, The Creation of Adam, c. 1508–1512</figcaption></figure><figure><img src=\"/img/art_giotto.webp\" alt=\"Giotto, Noli me tangere, c. 1305\" loading=\"lazy\"><figcaption>Giotto, Noli me tangere, c. 1305</figcaption></figure><figure><img src=\"/img/art_degas.webp\" alt=\"Edgar Degas, Study of Hands, c. 1860\" loading=\"lazy\"><figcaption>Edgar Degas, Study of Hands, c. 1860</figcaption></figure></div><p class=\"q\">One real-life meet-up a week is my winter “supplement” without a capsule. Who will you see this week?</p>",
+  "cta": "<h2>Want your own kit?</h2><p>DM me the word below and I'll tell you where I'd start for you, or book you in for a consultation.</p><div class=\"code\">WINTER</div><div class=\"contacts\"><div><span>Instagram</span>@nataliachiriateva</div></div>",
+  "fine": "This is my personal experience, not medical advice. Food supplements are not a substitute for a varied, balanced diet and a healthy lifestyle. If you're pregnant, breastfeeding, have a medical condition or take medication, talk to your doctor first. Links: Siberian Wellness EU store (Italy) with code 3024922. © 2026 Slow Shine by Nataly."
+}
