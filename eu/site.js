@@ -76,7 +76,6 @@ document.querySelectorAll('.ptabs .chip').forEach(button => button.setAttribute(
 document.querySelectorAll('[data-gp]').forEach(group => { group.hidden = group.dataset.gp !== selectedGroup; });
 document.querySelector('.language-switch').setAttribute('aria-label',t.lang === 'ru' ? 'Язык страницы' : 'Page language');
 document.querySelectorAll('[data-language]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.language === t.lang)));
-document.getElementById('russiaStore').textContent = t.lang === 'ru' ? 'Набор для России' : 'Russian store';
 }
 
 async function start() {
