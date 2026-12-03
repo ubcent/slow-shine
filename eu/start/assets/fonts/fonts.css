@@ -1,4 +1,12 @@
-/* Self-hosted Google Fonts: Latin subset. Licenses are alongside these files. */
+/* Self-hosted Google Fonts: Latin and arrow subsets. Licenses are alongside these files. */
+@font-face {
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('./inter-arrows-variable.woff2') format('woff2');
+  unicode-range: U+2193, U+2197;
+}
 @font-face {
   font-family: 'Inter';
   font-style: normal;

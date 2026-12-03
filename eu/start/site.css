@@ -19,9 +19,9 @@ img{display:block;max-width:100%;height:auto}
 .product-brand{color:var(--sage);letter-spacing:1.4px}
 .section-heading{display:flex;flex-direction:column;gap:14px;max-width:720px;margin-bottom:32px}
 .section-heading>p:not(.kicker){color:var(--soft)}
-.button{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:15px 24px;border:1px solid transparent;border-radius:100px;background:var(--sage);color:var(--card);font-size:14px;font-weight:600;line-height:1.6;text-decoration:none;transition:background .18s ease,transform .18s ease}
+.button{display:inline-block;text-align:center;padding:15px 24px;border:0;border-radius:100px;background:var(--sage);color:var(--card);font-size:14px;font-weight:600;line-height:1.6;text-decoration:none;transition:background .18s ease,transform .18s ease}
 .button:hover{background:#465B3E;transform:translateY(-1px)}
-.button-secondary{background:var(--paper);border-color:var(--line);color:var(--sage)}
+.button-secondary{background:var(--paper);box-shadow:inset 0 0 0 1px var(--line);color:var(--sage)}
 .button-secondary:hover{background:var(--cream)}
 .button-light{background:var(--cream);color:var(--ink)}
 .button-light:hover{background:var(--card)}
@@ -160,7 +160,7 @@ summary::-webkit-details-marker{display:none}
   html{scroll-padding-top:100px}body{font-size:16px}.container{padding-inline:24px}.section>.container{padding-block:48px}.section-heading{gap:14px;margin-bottom:32px}h2,.rules h2{font-size:34px}h3{font-size:28px}
   .header-inner{padding-block:18px;gap:12px}.brand-name{font-size:19px}.button-small{padding:11px 16px;font-size:13px}.wordmark{gap:12px}.button{font-size:14px}
   .hero-inner{display:flex;flex-direction:column;align-items:stretch;gap:22px;padding-block:40px}.hero-copy{gap:22px}.hero-copy>.kicker{font-size:10px}.brand-badge{font-size:13px}.hero-subtitle{font-size:16px}h1{font-size:48px}h1 em{display:inline;font-size:48px}h1 em::before{content:' '}
-  .hero-actions{gap:16px;align-self:stretch;align-items:stretch;padding:0}.hero-actions>.button{width:100%}.hero-actions .button-secondary{border:0;padding:0;border-radius:0;text-decoration:underline;background:none;font-size:13px;font-weight:400}.hero-actions .button-secondary span{display:none}
+  .hero-actions{gap:16px;align-self:stretch;align-items:stretch;padding:0}.hero-actions>.button{width:100%}.hero-actions .button-secondary{box-shadow:none;border:0;padding:0;border-radius:0;text-decoration:underline;background:none;font-size:13px;font-weight:400}
   .hero-signature{font-size:10px;align-self:center;text-align:center}.guide-cover{height:440px;padding:24px}.cream-arch{height:340px;padding:44px 24px 24px;gap:16px}.cover-products{height:125px}.cover-motto{font-size:23px}.cover-caption{font-size:8px;letter-spacing:1.4px}
   .rules-list h3{font-size:17px}.rules-list p{font-size:16px}.rules-list{gap:26px}.rules-list li{gap:20px}
   .foundation-card{display:flex;flex-direction:column;gap:24px;padding:24px;align-items:stretch}.foundation-card .packshot{height:220px}.product-identity{gap:16px}.product-identity>p:not(.product-brand){font-size:16px}.product-details{gap:20px}
