@@ -5,12 +5,34 @@
   "outputDirectory": "dist",
   "trailingSlash": false,
   "redirects": [
-    { "source": "/", "destination": "/ru", "permanent": true },
-    { "source": "/en", "destination": "/eu", "permanent": true },
-    { "source": "/en/", "destination": "/eu", "permanent": true }
+    {
+      "source": "/",
+      "destination": "/ru",
+      "permanent": true
+    },
+    {
+      "source": "/en",
+      "destination": "/eu",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "destination": "/eu",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/ru", "destination": "/ru/index.html" },
-    { "source": "/eu", "destination": "/eu/index.html" }
+    {
+      "source": "/ru",
+      "destination": "/ru/index.html"
+    },
+    {
+      "source": "/eu",
+      "destination": "/eu/index.html"
+    },
+    {
+      "source": "/eu/start",
+      "destination": "/eu/start/index.html"
+    }
   ]
 }
